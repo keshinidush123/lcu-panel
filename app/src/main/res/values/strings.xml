@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Lcu Edge</string>
+    <string name="edge_handle_desc">Open Edge Panel</string>
+    <string name="settings_desc">Panel Settings</string>
+    <string name="apps_drawer_desc">All Apps</string>
+    <string name="edit_panel_desc">Edit Edge Panel</string>
+    <string name="smart_select">Smart select</string>
+    <string name="now_brief">Now brief</string>
+    <string name="creative_studio">Creative studio</string>
+    <string name="interpreter">Interpreter</string>
+    <string name="notes">Notes</string>
+    <string name="gallery">Gallery</string>
+    <string name="clock">Clock</string>
+    <string name="calendar">Calendar</string>
+    <string name="set_as_wallpaper">Set as wallpaper</string>
+    <string name="create_gif">Create GIF</string>
+    <string name="close_desc">Close</string>
+    <string name="back_desc">Back</string>
+    <string name="edit_desc">Edit and annotate</string>
+    <string name="pin_desc">Pin to screen</string>
+    <string name="copy_desc">Copy image</string>
+    <string name="share_desc">Share</string>
+    <string name="save_desc">Save to gallery</string>
+    <string name="offline_ready">100% Offline Ready</string>
+    <string name="accessibility_service_desc">Used only when you tap Smart Select to capture a still image offline with no video recording popup. Lcu Edge does not read screen text or track activity.</string>
+</resources>

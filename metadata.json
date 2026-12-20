@@ -1,0 +1,6 @@
+{
+  "name": "Lcu Edge",
+  "description": "Ultra-smooth offline Edge Panel with Smart Select, GIF creator, Creative Studio, Quick Notes, Gallery Vault, Phrasebook, Clock, and Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
